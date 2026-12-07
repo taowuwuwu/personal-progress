@@ -2,7 +2,7 @@
 
 [打开个人项目总览](https://github.com/users/taowuwuwu/projects/1/views/1)
 
-私人项目记录，仅本人使用。仓库和 Projects 总览均为私有。
+项目进度公开供同事和其他访问者查看，无需登录即可阅读。仓库和 Projects 总览均已公开，由本人维护进展，编辑权限另行授权。
 
 ## 项目详情
 
